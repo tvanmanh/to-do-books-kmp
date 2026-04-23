@@ -18,6 +18,8 @@ tasks.register("clean", Delete::class) {
     delete(rootProject.layout.buildDirectory)
 }
 
+apply(from = rootProject.file("gradle/testLog/test-logging.gradle.kts"))
+
 subprojects {
     plugins.withId("com.android.application") {
         extensions.configure<ApplicationExtension> {

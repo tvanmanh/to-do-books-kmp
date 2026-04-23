@@ -76,6 +76,9 @@ Run Android unit tests:
 ./gradlew testDebugUnitTest
 ```
 
+Latest recorded unit-test result and summary:
+[docs/test](docs/test/README.md)
+
 Run all Android verification checks available through Gradle:
 
 ```bash
@@ -133,7 +136,7 @@ xcodebuild -workspace iosApp/iosApp.xcworkspace -scheme iosApp -configuration De
 | `KMP Decision ADR`         | Why Kotlin Multiplatform was chosen over Flutter and React Native for this codebase direction.                    | [docs/adr/0001-kmp-over-flutter-react-native.md](docs/adr/0001-kmp-over-flutter-react-native.md) |
 | `Architecture ADR`         | Modular clean architecture, module boundaries, folder structure, dependency flow, and data flow.                  | [docs/adr/0002-modular-clean-architecture.md](docs/adr/0002-modular-clean-architecture.md)       |
 | `Dependency Injection ADR` | Why dependency injection is used and why Koin fits the project.                                                   | [docs/adr/0003-dependency-injection-koin.md](docs/adr/0003-dependency-injection-koin.md)         |
-| `Network ADR`              | Why a shared Ktor client is used for the network layer and how it keeps Android and iOS behavior consistent.      | [docs/adr/0004-network-retrofit.md](docs/adr/0004-network-retrofit.md)                           |
+| `Network ADR`              | Why a shared Ktor client is used for the network layer and how it keeps Android and iOS behavior consistent.      | [docs/adr/0004-network-ktor.md](docs/adr/0004-network-ktor.md)                                   |
 | `Database ADR`             | Why Room is used for local persistence and how it supports the data layer.                                        | [docs/adr/0005-database-room.md](docs/adr/0005-database-room.md)                                 |
 | `Offline-First ADR`        | Why offline-first matters here and how pending local changes are handled.                                         | [docs/adr/0006-offline-first.md](docs/adr/0006-offline-first.md)                                 |
 | `Error Handling ADR`       | Error-handling strategy for connectivity status, retry behavior, timeout policy, and server-side failure mapping. | [docs/adr/0007-error-handling-and-resilience.md](docs/adr/0007-error-handling-and-resilience.md) |

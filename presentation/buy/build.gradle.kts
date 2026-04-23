@@ -35,9 +35,7 @@ kotlin {
             implementation(kotlin("test"))
             implementation(libs.kotlinx.coroutines.test)
         }
-        // Explicitly link commonTest to androidUnitTest and add junit
         val androidUnitTest by getting {
-            dependsOn(commonTest.get())
             dependencies {
                 implementation(libs.junit4)
             }
