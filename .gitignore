@@ -1,0 +1,34 @@
+.DS_Store
+
+# Gradle / Kotlin
+.gradle/
+.gradle-home/
+.kotlin/
+build/
+*/build/
+
+# Android / local machine config
+local.properties
+captures/
+
+# IntelliJ / Android Studio / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Xcode / iOS
+.derivedData/
+.derivedData-verification/
+.derivedData-verification-2/
+.derivedData-verification-3/
+DerivedData/
+iosApp/build/
+iosApp/.symlinks/
+iosApp/Pods/
+iosApp/Podfile.lock
+iosApp/*.xcworkspace/xcuserdata/
+iosApp/*.xcodeproj/xcuserdata/
+iosApp/*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Logs
+*.log
