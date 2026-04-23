@@ -12,6 +12,11 @@ The application currently focuses on five main product flows:
 - `Sell` for local listing creation and inventory management
 - `Sync` for manual sync feedback and background sync status
 
+## Demo Videos
+
+- Android demo: [docs/demo/Demo_Android.mp4](docs/demo/Demo_Android.mp4)
+- iOS demo: [docs/demo/Demo_iOS.mp4](docs/demo/Demo_iOS.mp4)
+
 ## Project Setup
 
 ### Requirements
